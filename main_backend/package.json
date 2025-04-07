@@ -6,13 +6,16 @@
   "main": "index.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start":"tsc && node --env-file=.env build/index.js"
+    "start": "tsc && node --env-file=.env build/index.js"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "@types/express": "^5.0.1",
+    "aws-sdk": "^2.1692.0",
+    "body-parser": "^2.2.0",
     "express": "^5.1.0",
+    "multer": "^1.4.5-lts.2",
     "prisma": "^6.5.0"
   }
 }
